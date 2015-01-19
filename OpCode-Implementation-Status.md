@@ -42,7 +42,7 @@
 | Call           | call           |      Y      |
 | Calli          | calli          | No - won't support, use EmitCalli, as per documentation advise |
 | Ret            | ret            |      Y      |
-| Br_S           | br.s           |             |
+| Br_S           | br.s           |      Y      |
 | Brfalse_S      | brfalse.s      |      Y      |
 | Brtrue_S       | brtrue.s       |      Y      |
 | Beq_S          | beq.s          |      Y      |
@@ -55,7 +55,7 @@
 | Bgt_Un_S       | bgt.un.s       |      Y      |
 | Ble_Un_S       | ble.un.s       |      Y      |
 | Blt_Un_S       | blt.un.s       |      Y      |
-| Br             | br             |             |
+| Br             | br             |      Y      |
 | Brfalse        | brfalse        |      Y      |
 | Brtrue         | brtrue         |      Y      |
 | Beq            | beq            |      Y      |
@@ -68,7 +68,7 @@
 | Bgt_Un         | bgt.un         |      Y      |
 | Ble_Un         | ble.un         |      Y      |
 | Blt_Un         | blt.un         |      Y      |
-| Switch         | switch         |             |
+| Switch         | switch         |      Y      |
 | Ldind_I1       | ldind.i1       |             |
 | Ldind_U1       | ldind.u1       |             |
 | Ldind_I2       | ldind.i2       |             |
