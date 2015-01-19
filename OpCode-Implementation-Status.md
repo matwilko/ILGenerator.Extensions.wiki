@@ -36,8 +36,8 @@
 | Ldc_I8         | ldc.i8         |      Y      |
 | Ldc_R4         | ldc.r4         |      Y      |
 | Ldc_R8         | ldc.r8         |      Y      |
-| Dup            | dup            |             |
-| Pop            | pop            |             |
+| Dup            | dup            |      Y      |
+| Pop            | pop            |      Y      |
 | Jmp            | jmp            |             |
 | Call           | call           |             |
 | Calli          | calli          |             |
@@ -113,7 +113,7 @@
 | Callvirt       | callvirt       |             |
 | Cpobj          | cpobj          |             |
 | Ldobj          | ldobj          |             |
-| Ldstr          | ldstr          |             |
+| Ldstr          | ldstr          |      Y      |
 | Newobj         | newobj         |             |
 | Castclass      | castclass      |             |
 | Isinst         | isinst         |             |
