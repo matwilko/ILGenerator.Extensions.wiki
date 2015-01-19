@@ -38,10 +38,10 @@
 | Ldc_R8         | ldc.r8         |      Y      |
 | Dup            | dup            |      Y      |
 | Pop            | pop            |      Y      |
-| Jmp            | jmp            |             |
-| Call           | call           |             |
-| Calli          | calli          |             |
-| Ret            | ret            |             |
+| Jmp            | jmp            |      Y      |
+| Call           | call           |      Y      |
+| Calli          | calli          | No - won't support, use EmitCalli, as per documentation advise |
+| Ret            | ret            |      Y      |
 | Br_S           | br.s           |             |
 | Brfalse_S      | brfalse.s      |      Y      |
 | Brtrue_S       | brtrue.s       |      Y      |
@@ -110,7 +110,7 @@
 | Conv_R8        | conv.r8        |      Y      |
 | Conv_U4        | conv.u4        |      Y      |
 | Conv_U8        | conv.u8        |      Y      |
-| Callvirt       | callvirt       |             |
+| Callvirt       | callvirt       |      Y      |
 | Cpobj          | cpobj          |             |
 | Ldobj          | ldobj          |             |
 | Ldstr          | ldstr          |      Y      |
@@ -209,9 +209,9 @@
 | Endfilter      | endfilter      |             |
 | Unaligned      | unaligned.     |             |
 | Volatile       | volatile.      |             |
-| Tailcall       | tail.          |             |
+| Tailcall       | tail.          |      Y      |
 | Initobj        | initobj        |             |
-| Constrained    | constrained.   |             |
+| Constrained    | constrained.   |      Y      |
 | Cpblk          | cpblk          |             |
 | Initblk        | initblk        |             |
 | Rethrow        | rethrow        |             |
