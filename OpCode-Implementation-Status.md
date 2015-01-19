@@ -2,24 +2,24 @@
 -----------------|----------------|:-----------:|
 | Nop            | nop            |             |
 | Break          | break          |             |
-| Ldarg_0        | ldarg.0        |             |
-| Ldarg_1        | ldarg.1        |             |
-| Ldarg_2        | ldarg.2        |             |
-| Ldarg_3        | ldarg.3        |             |
-| Ldloc_0        | ldloc.0        |             |
-| Ldloc_1        | ldloc.1        |             |
-| Ldloc_2        | ldloc.2        |             |
-| Ldloc_3        | ldloc.3        |             |
-| Stloc_0        | stloc.0        |             |
-| Stloc_1        | stloc.1        |             |
-| Stloc_2        | stloc.2        |             |
-| Stloc_3        | stloc.3        |             |
-| Ldarg_S        | ldarg.s        |             |
-| Ldarga_S       | ldarga.s       |             |
-| Starg_S        | starg.s        |             |
-| Ldloc_S        | ldloc.s        |             |
-| Ldloca_S       | ldloca.s       |             |
-| Stloc_S        | stloc.s        |             |
+| Ldarg_0        | ldarg.0        |      Y      |
+| Ldarg_1        | ldarg.1        |      Y      |
+| Ldarg_2        | ldarg.2        |      Y      |
+| Ldarg_3        | ldarg.3        |      Y      |
+| Ldloc_0        | ldloc.0        |      Y      |
+| Ldloc_1        | ldloc.1        |      Y      |
+| Ldloc_2        | ldloc.2        |      Y      |
+| Ldloc_3        | ldloc.3        |      Y      |
+| Stloc_0        | stloc.0        |      Y      |
+| Stloc_1        | stloc.1        |      Y      |
+| Stloc_2        | stloc.2        |      Y      |
+| Stloc_3        | stloc.3        |      Y      |
+| Ldarg_S        | ldarg.s        |      Y      |
+| Ldarga_S       | ldarga.s       |      Y      |
+| Starg_S        | starg.s        |      Y      |
+| Ldloc_S        | ldloc.s        |      Y      |
+| Ldloca_S       | ldloca.s       |      Y      |
+| Stloc_S        | stloc.s        |      Y      |
 | Ldnull         | ldnull         |      Y      |
 | Ldc_I4_M1      | ldc.i4.m1      |             |
 | Ldc_I4_0       | ldc.i4.0       |      Y      |
@@ -191,7 +191,7 @@
 | Leave_S        | leave.s        |             |
 | Stind_I        | stind.i        |             |
 | Conv_U         | conv.u         |             |
-| Arglist        | arglist        |             |
+| Arglist        | arglist        |      Y      |
 | Ceq            | ceq            |      Y      |
 | Cgt            | cgt            |      Y      |
 | Cgt_Un         | cgt.un         |      Y      |
@@ -199,12 +199,12 @@
 | Clt_Un         | clt.un         |      Y      |
 | Ldftn          | ldftn          |             |
 | Ldvirtftn      | ldvirtftn      |             |
-| Ldarg          | ldarg          |             |
-| Ldarga         | ldarga         |             |
-| Starg          | starg          |             |
-| Ldloc          | ldloc          |             |
-| Ldloca         | ldloca         |             |
-| Stloc          | stloc          |             |
+| Ldarg          | ldarg          |      Y      |
+| Ldarga         | ldarga         |      Y      |
+| Starg          | starg          |      Y      |
+| Ldloc          | ldloc          |      Y      |
+| Ldloca         | ldloca         |      Y      |
+| Stloc          | stloc          |      Y      |
 | Localloc       | localloc       |             |
 | Endfilter      | endfilter      |             |
 | Unaligned      | unaligned.     |             |
