@@ -1,0 +1,220 @@
+| Emit OpCode    | IL Opcode      | Implemented |
+-----------------|----------------|:-----------:|
+| Nop            | nop            |             |
+| Break          | break          |             |
+| Ldarg_0        | ldarg.0        |             |
+| Ldarg_1        | ldarg.1        |             |
+| Ldarg_2        | ldarg.2        |             |
+| Ldarg_3        | ldarg.3        |             |
+| Ldloc_0        | ldloc.0        |             |
+| Ldloc_1        | ldloc.1        |             |
+| Ldloc_2        | ldloc.2        |             |
+| Ldloc_3        | ldloc.3        |             |
+| Stloc_0        | stloc.0        |             |
+| Stloc_1        | stloc.1        |             |
+| Stloc_2        | stloc.2        |             |
+| Stloc_3        | stloc.3        |             |
+| Ldarg_S        | ldarg.s        |             |
+| Ldarga_S       | ldarga.s       |             |
+| Starg_S        | starg.s        |             |
+| Ldloc_S        | ldloc.s        |             |
+| Ldloca_S       | ldloca.s       |             |
+| Stloc_S        | stloc.s        |             |
+| Ldnull         | ldnull         |      Y      |
+| Ldc_I4_M1      | ldc.i4.m1      |             |
+| Ldc_I4_0       | ldc.i4.0       |      Y      |
+| Ldc_I4_1       | ldc.i4.1       |      Y      |
+| Ldc_I4_2       | ldc.i4.2       |      Y      |
+| Ldc_I4_3       | ldc.i4.3       |      Y      |
+| Ldc_I4_4       | ldc.i4.4       |      Y      |
+| Ldc_I4_5       | ldc.i4.5       |      Y      |
+| Ldc_I4_6       | ldc.i4.6       |      Y      |
+| Ldc_I4_7       | ldc.i4.7       |      Y      |
+| Ldc_I4_8       | ldc.i4.8       |      Y      |
+| Ldc_I4_S       | ldc.i4.s       |      Y      |
+| Ldc_I4         | ldc.i4         |      Y      |
+| Ldc_I8         | ldc.i8         |      Y      |
+| Ldc_R4         | ldc.r4         |      Y      |
+| Ldc_R8         | ldc.r8         |      Y      |
+| Dup            | dup            |             |
+| Pop            | pop            |             |
+| Jmp            | jmp            |             |
+| Call           | call           |             |
+| Calli          | calli          |             |
+| Ret            | ret            |             |
+| Br_S           | br.s           |             |
+| Brfalse_S      | brfalse.s      |      Y      |
+| Brtrue_S       | brtrue.s       |      Y      |
+| Beq_S          | beq.s          |      Y      |
+| Bge_S          | bge.s          |      Y      |
+| Bgt_S          | bgt.s          |      Y      |
+| Ble_S          | ble.s          |      Y      |
+| Blt_S          | blt.s          |      Y      |
+| Bne_Un_S       | bne.un.s       |             |
+| Bge_Un_S       | bge.un.s       |      Y      |
+| Bgt_Un_S       | bgt.un.s       |      Y      |
+| Ble_Un_S       | ble.un.s       |      Y      |
+| Blt_Un_S       | blt.un.s       |      Y      |
+| Br             | br             |             |
+| Brfalse        | brfalse        |      Y      |
+| Brtrue         | brtrue         |      Y      |
+| Beq            | beq            |      Y      |
+| Bge            | bge            |      Y      |
+| Bgt            | bgt            |      Y      |
+| Ble            | ble            |      Y      |
+| Blt            | blt            |      Y      |
+| Bne_Un         | bne.un         |      Y      |
+| Bge_Un         | bge.un         |      Y      |
+| Bgt_Un         | bgt.un         |      Y      |
+| Ble_Un         | ble.un         |      Y      |
+| Blt_Un         | blt.un         |      Y      |
+| Switch         | switch         |             |
+| Ldind_I1       | ldind.i1       |             |
+| Ldind_U1       | ldind.u1       |             |
+| Ldind_I2       | ldind.i2       |             |
+| Ldind_U2       | ldind.u2       |             |
+| Ldind_I4       | ldind.i4       |             |
+| Ldind_U4       | ldind.u4       |             |
+| Ldind_I8       | ldind.i8       |             |
+| Ldind_I        | ldind.i        |             |
+| Ldind_R4       | ldind.r4       |             |
+| Ldind_R8       | ldind.r8       |             |
+| Ldind_Ref      | ldind.ref      |             |
+| Stind_Ref      | stind.ref      |             |
+| Stind_I1       | stind.i1       |             |
+| Stind_I2       | stind.i2       |             |
+| Stind_I4       | stind.i4       |             |
+| Stind_I8       | stind.i8       |             |
+| Stind_R4       | stind.r4       |             |
+| Stind_R8       | stind.r8       |             |
+| Add            | add            |      Y      |
+| Sub            | sub            |      Y      |
+| Mul            | mul            |      Y      |
+| Div            | div            |      Y      |
+| Div_Un         | div.un         |      Y      |
+| Rem            | rem            |      Y      |
+| Rem_Un         | rem.un         |      Y      |
+| And            | and            |      Y      |
+| Or             | or             |      Y      |
+| Xor            | xor            |      Y      |
+| Shl            | shl            |      Y      |
+| Shr            | shr            |      Y      |
+| Shr_Un         | shr.un         |      Y      |
+| Neg            | neg            |      Y      |
+| Not            | not            |      Y      |
+| Conv_I1        | conv.i1        |      Y      |
+| Conv_I2        | conv.i2        |      Y      |
+| Conv_I4        | conv.i4        |      Y      |
+| Conv_I8        | conv.i8        |      Y      |
+| Conv_R4        | conv.r4        |      Y      |
+| Conv_R8        | conv.r8        |      Y      |
+| Conv_U4        | conv.u4        |      Y      |
+| Conv_U8        | conv.u8        |      Y      |
+| Callvirt       | callvirt       |             |
+| Cpobj          | cpobj          |             |
+| Ldobj          | ldobj          |             |
+| Ldstr          | ldstr          |             |
+| Newobj         | newobj         |             |
+| Castclass      | castclass      |             |
+| Isinst         | isinst         |             |
+| Conv_R_Un      | conv.r.un      |      Y      |
+| Unbox          | unbox          |             |
+| Throw          | throw          |             |
+| Ldfld          | ldfld          |             |
+| Ldflda         | ldflda         |             |
+| Stfld          | stfld          |             |
+| Ldsfld         | ldsfld         |             |
+| Ldsflda        | ldsflda        |             |
+| Stsfld         | stsfld         |             |
+| Stobj          | stobj          |             |
+| Conv_Ovf_I1_Un | conv.ovf.i1.un |      Y      |
+| Conv_Ovf_I2_Un | conv.ovf.i2.un |      Y      |
+| Conv_Ovf_I4_Un | conv.ovf.i4.un |      Y      |
+| Conv_Ovf_I8_Un | conv.ovf.i8.un |      Y      |
+| Conv_Ovf_U1_Un | conv.ovf.u1.un |      Y      |
+| Conv_Ovf_U2_Un | conv.ovf.u2.un |      Y      |
+| Conv_Ovf_U4_Un | conv.ovf.u4.un |      Y      |
+| Conv_Ovf_U8_Un | conv.ovf.u8.un |      Y      |
+| Conv_Ovf_I_Un  | conv.ovf.i.un  |      Y      |
+| Conv_Ovf_U_Un  | conv.ovf.u.un  |      Y      |
+| Box            | box            |             |
+| Newarr         | newarr         |             |
+| Ldlen          | ldlen          |             |
+| Ldelema        | ldelema        |             |
+| Ldelem_I1      | ldelem.i1      |             |
+| Ldelem_U1      | ldelem.u1      |             |
+| Ldelem_I2      | ldelem.i2      |             |
+| Ldelem_U2      | ldelem.u2      |             |
+| Ldelem_I4      | ldelem.i4      |             |
+| Ldelem_U4      | ldelem.u4      |             |
+| Ldelem_I8      | ldelem.i8      |             |
+| Ldelem_I       | ldelem.i       |             |
+| Ldelem_R4      | ldelem.r4      |             |
+| Ldelem_R8      | ldelem.r8      |             |
+| Ldelem_Ref     | ldelem.ref     |             |
+| Stelem_I       | stelem.i       |             |
+| Stelem_I1      | stelem.i1      |             |
+| Stelem_I2      | stelem.i2      |             |
+| Stelem_I4      | stelem.i4      |             |
+| Stelem_I8      | stelem.i8      |             |
+| Stelem_R4      | stelem.r4      |             |
+| Stelem_R8      | stelem.r8      |             |
+| Stelem_Ref     | stelem.ref     |             |
+| Ldelem         | ldelem         |             |
+| Stelem         | stelem         |             |
+| Unbox_Any      | unbox.any      |             |
+| Conv_Ovf_I1    | conv.ovf.i1    |      Y      |
+| Conv_Ovf_U1    | conv.ovf.u1    |      Y      |
+| Conv_Ovf_I2    | conv.ovf.i2    |      Y      |
+| Conv_Ovf_U2    | conv.ovf.u2    |      Y      |
+| Conv_Ovf_I4    | conv.ovf.i4    |      Y      |
+| Conv_Ovf_U4    | conv.ovf.u4    |      Y      |
+| Conv_Ovf_I8    | conv.ovf.i8    |      Y      |
+| Conv_Ovf_U8    | conv.ovf.u8    |      Y      |
+| Refanyval      | refanyval      |             |
+| Ckfinite       | ckfinite       |             |
+| Mkrefany       | mkrefany       |             |
+| Ldtoken        | ldtoken        |             |
+| Conv_U2        | conv.u2        |      Y      |
+| Conv_U1        | conv.u1        |      Y      |
+| Conv_I         | conv.i         |             |
+| Conv_Ovf_I     | conv.ovf.i     |             |
+| Conv_Ovf_U     | conv.ovf.u     |             |
+| Add_Ovf        | add.ovf        |      Y      |
+| Add_Ovf_Un     | add.ovf.un     |      Y      |
+| Mul_Ovf        | mul.ovf        |      Y      |
+| Mul_Ovf_Un     | mul.ovf.un     |      Y      |
+| Sub_Ovf        | sub.ovf        |      Y      |
+| Sub_Ovf_Un     | sub.ovf.un     |      Y      |
+| Endfinally     | endfinally     |             |
+| Leave          | leave          |             |
+| Leave_S        | leave.s        |             |
+| Stind_I        | stind.i        |             |
+| Conv_U         | conv.u         |             |
+| Arglist        | arglist        |             |
+| Ceq            | ceq            |      Y      |
+| Cgt            | cgt            |      Y      |
+| Cgt_Un         | cgt.un         |      Y      |
+| Clt            | clt            |      Y      |
+| Clt_Un         | clt.un         |      Y      |
+| Ldftn          | ldftn          |             |
+| Ldvirtftn      | ldvirtftn      |             |
+| Ldarg          | ldarg          |             |
+| Ldarga         | ldarga         |             |
+| Starg          | starg          |             |
+| Ldloc          | ldloc          |             |
+| Ldloca         | ldloca         |             |
+| Stloc          | stloc          |             |
+| Localloc       | localloc       |             |
+| Endfilter      | endfilter      |             |
+| Unaligned      | unaligned.     |             |
+| Volatile       | volatile.      |             |
+| Tailcall       | tail.          |             |
+| Initobj        | initobj        |             |
+| Constrained    | constrained.   |             |
+| Cpblk          | cpblk          |             |
+| Initblk        | initblk        |             |
+| Rethrow        | rethrow        |             |
+| Sizeof         | sizeof         |             |
+| Refanytype     | refanytype     |             |
+| Readonly       | readonly.      |             |
