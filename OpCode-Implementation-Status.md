@@ -1,7 +1,7 @@
 | Emit OpCode    | IL Opcode      | Implemented |
 -----------------|----------------|:-----------:|
-| Nop            | nop            |             |
-| Break          | break          |             |
+| Nop            | nop            |      Y      |
+| Break          | break          |      Y      |
 | Ldarg_0        | ldarg.0        |      Y      |
 | Ldarg_1        | ldarg.1        |      Y      |
 | Ldarg_2        | ldarg.2        |      Y      |
