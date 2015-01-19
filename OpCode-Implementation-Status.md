@@ -21,7 +21,7 @@
 | Ldloca_S       | ldloca.s       |      Y      |
 | Stloc_S        | stloc.s        |      Y      |
 | Ldnull         | ldnull         |      Y      |
-| Ldc_I4_M1      | ldc.i4.m1      |             |
+| Ldc_I4_M1      | ldc.i4.m1      |      Y      |
 | Ldc_I4_0       | ldc.i4.0       |      Y      |
 | Ldc_I4_1       | ldc.i4.1       |      Y      |
 | Ldc_I4_2       | ldc.i4.2       |      Y      |
