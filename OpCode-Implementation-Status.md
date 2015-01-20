@@ -215,6 +215,6 @@
 | Cpblk          | cpblk          |      Y      |
 | Initblk        | initblk        |      Y      |
 | Rethrow        | rethrow        |      Y      |
-| Sizeof         | sizeof         |             |
+| Sizeof         | sizeof         |      Y      |
 | Refanytype     | refanytype     |             |
 | Readonly       | readonly.      |             |
