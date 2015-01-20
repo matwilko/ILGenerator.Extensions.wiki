@@ -139,29 +139,29 @@
 | Conv_Ovf_U_Un  | conv.ovf.u.un  |      Y      |
 | Box            | box            |      Y      |
 | Newarr         | newarr         |      Y      |
-| Ldlen          | ldlen          |             |
+| Ldlen          | ldlen          |      Y      |
 | Ldelema        | ldelema        |             |
-| Ldelem_I1      | ldelem.i1      |             |
-| Ldelem_U1      | ldelem.u1      |             |
-| Ldelem_I2      | ldelem.i2      |             |
-| Ldelem_U2      | ldelem.u2      |             |
-| Ldelem_I4      | ldelem.i4      |             |
-| Ldelem_U4      | ldelem.u4      |             |
-| Ldelem_I8      | ldelem.i8      |             |
+| Ldelem_I1      | ldelem.i1      |      Y      |
+| Ldelem_U1      | ldelem.u1      |      Y      |
+| Ldelem_I2      | ldelem.i2      |      Y      |
+| Ldelem_U2      | ldelem.u2      |      Y      |
+| Ldelem_I4      | ldelem.i4      |      Y      |
+| Ldelem_U4      | ldelem.u4      |      Y      |
+| Ldelem_I8      | ldelem.i8      |      Y      |
 | Ldelem_I       | ldelem.i       |             |
-| Ldelem_R4      | ldelem.r4      |             |
-| Ldelem_R8      | ldelem.r8      |             |
-| Ldelem_Ref     | ldelem.ref     |             |
+| Ldelem_R4      | ldelem.r4      |      Y      |
+| Ldelem_R8      | ldelem.r8      |      Y      |
+| Ldelem_Ref     | ldelem.ref     |      Y      |
 | Stelem_I       | stelem.i       |             |
-| Stelem_I1      | stelem.i1      |             |
-| Stelem_I2      | stelem.i2      |             |
-| Stelem_I4      | stelem.i4      |             |
-| Stelem_I8      | stelem.i8      |             |
-| Stelem_R4      | stelem.r4      |             |
-| Stelem_R8      | stelem.r8      |             |
-| Stelem_Ref     | stelem.ref     |             |
-| Ldelem         | ldelem         |             |
-| Stelem         | stelem         |             |
+| Stelem_I1      | stelem.i1      |      Y      |
+| Stelem_I2      | stelem.i2      |      Y      |
+| Stelem_I4      | stelem.i4      |      Y      |
+| Stelem_I8      | stelem.i8      |      Y      |
+| Stelem_R4      | stelem.r4      |      Y      |
+| Stelem_R8      | stelem.r8      |      Y      |
+| Stelem_Ref     | stelem.ref     |      Y      |
+| Ldelem         | ldelem         |      Y      |
+| Stelem         | stelem         |      Y      |
 | Unbox_Any      | unbox.any      |      Y      |
 | Conv_Ovf_I1    | conv.ovf.i1    |      Y      |
 | Conv_Ovf_U1    | conv.ovf.u1    |      Y      |
