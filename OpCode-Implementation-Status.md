@@ -50,7 +50,7 @@
 | Bgt_S          | bgt.s          |      Y      |
 | Ble_S          | ble.s          |      Y      |
 | Blt_S          | blt.s          |      Y      |
-| Bne_Un_S       | bne.un.s       |             |
+| Bne_Un_S       | bne.un.s       |      Y      |
 | Bge_Un_S       | bge.un.s       |      Y      |
 | Bgt_Un_S       | bgt.un.s       |      Y      |
 | Ble_Un_S       | ble.un.s       |      Y      |
