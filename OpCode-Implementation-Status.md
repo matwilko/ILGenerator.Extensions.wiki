@@ -119,7 +119,7 @@
 | Isinst         | isinst         |             |
 | Conv_R_Un      | conv.r.un      |      Y      |
 | Unbox          | unbox          |             |
-| Throw          | throw          |             |
+| Throw          | throw          |      Y      |
 | Ldfld          | ldfld          |             |
 | Ldflda         | ldflda         |             |
 | Stfld          | stfld          |             |
@@ -186,9 +186,9 @@
 | Mul_Ovf_Un     | mul.ovf.un     |      Y      |
 | Sub_Ovf        | sub.ovf        |      Y      |
 | Sub_Ovf_Un     | sub.ovf.un     |      Y      |
-| Endfinally     | endfinally     |             |
-| Leave          | leave          |             |
-| Leave_S        | leave.s        |             |
+| Endfinally     | endfinally     | N - no need to support directly, ILGenerator weaves in as necessary |
+| Leave          | leave          |      Y      |
+| Leave_S        | leave.s        |      Y      |
 | Stind_I        | stind.i        |             |
 | Conv_U         | conv.u         |             |
 | Arglist        | arglist        |      Y      |
@@ -206,7 +206,7 @@
 | Ldloca         | ldloca         |      Y      |
 | Stloc          | stloc          |      Y      |
 | Localloc       | localloc       |             |
-| Endfilter      | endfilter      |             |
+| Endfilter      | endfilter      | N - no need to support directly, ILGenerator weaves in as necessary |
 | Unaligned      | unaligned.     |             |
 | Volatile       | volatile.      |             |
 | Tailcall       | tail.          |      Y      |
@@ -214,7 +214,7 @@
 | Constrained    | constrained.   |      Y      |
 | Cpblk          | cpblk          |             |
 | Initblk        | initblk        |             |
-| Rethrow        | rethrow        |             |
+| Rethrow        | rethrow        |      Y      |
 | Sizeof         | sizeof         |             |
 | Refanytype     | refanytype     |             |
 | Readonly       | readonly.      |             |
