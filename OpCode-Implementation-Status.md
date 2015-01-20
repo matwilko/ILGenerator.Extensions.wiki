@@ -69,24 +69,24 @@
 | Ble_Un         | ble.un         |      Y      |
 | Blt_Un         | blt.un         |      Y      |
 | Switch         | switch         |      Y      |
-| Ldind_I1       | ldind.i1       |             |
-| Ldind_U1       | ldind.u1       |             |
-| Ldind_I2       | ldind.i2       |             |
-| Ldind_U2       | ldind.u2       |             |
-| Ldind_I4       | ldind.i4       |             |
-| Ldind_U4       | ldind.u4       |             |
-| Ldind_I8       | ldind.i8       |             |
+| Ldind_I1       | ldind.i1       |      Y      |
+| Ldind_U1       | ldind.u1       |      Y      |
+| Ldind_I2       | ldind.i2       |      Y      |
+| Ldind_U2       | ldind.u2       |      Y      |
+| Ldind_I4       | ldind.i4       |      Y      |
+| Ldind_U4       | ldind.u4       |      Y      |
+| Ldind_I8       | ldind.i8       |      Y      |
 | Ldind_I        | ldind.i        |             |
-| Ldind_R4       | ldind.r4       |             |
-| Ldind_R8       | ldind.r8       |             |
-| Ldind_Ref      | ldind.ref      |             |
-| Stind_Ref      | stind.ref      |             |
-| Stind_I1       | stind.i1       |             |
-| Stind_I2       | stind.i2       |             |
-| Stind_I4       | stind.i4       |             |
-| Stind_I8       | stind.i8       |             |
-| Stind_R4       | stind.r4       |             |
-| Stind_R8       | stind.r8       |             |
+| Ldind_R4       | ldind.r4       |      Y      |
+| Ldind_R8       | ldind.r8       |      Y      |
+| Ldind_Ref      | ldind.ref      |      Y      |
+| Stind_Ref      | stind.ref      |      Y      |
+| Stind_I1       | stind.i1       |      Y      |
+| Stind_I2       | stind.i2       |      Y      |
+| Stind_I4       | stind.i4       |      Y      |
+| Stind_I8       | stind.i8       |      Y      |
+| Stind_R4       | stind.r4       |      Y      |
+| Stind_R8       | stind.r8       |      Y      |
 | Add            | add            |      Y      |
 | Sub            | sub            |      Y      |
 | Mul            | mul            |      Y      |
