@@ -111,14 +111,14 @@
 | Conv_U4        | conv.u4        |      Y      |
 | Conv_U8        | conv.u8        |      Y      |
 | Callvirt       | callvirt       |      Y      |
-| Cpobj          | cpobj          |             |
-| Ldobj          | ldobj          |             |
+| Cpobj          | cpobj          |      Y      |
+| Ldobj          | ldobj          |      Y      |
 | Ldstr          | ldstr          |      Y      |
-| Newobj         | newobj         |             |
-| Castclass      | castclass      |             |
-| Isinst         | isinst         |             |
+| Newobj         | newobj         |      Y      |
+| Castclass      | castclass      |      Y      |
+| Isinst         | isinst         |      Y      |
 | Conv_R_Un      | conv.r.un      |      Y      |
-| Unbox          | unbox          |             |
+| Unbox          | unbox          |      Y      |
 | Throw          | throw          |      Y      |
 | Ldfld          | ldfld          |             |
 | Ldflda         | ldflda         |             |
@@ -126,7 +126,7 @@
 | Ldsfld         | ldsfld         |             |
 | Ldsflda        | ldsflda        |             |
 | Stsfld         | stsfld         |             |
-| Stobj          | stobj          |             |
+| Stobj          | stobj          |      Y      |
 | Conv_Ovf_I1_Un | conv.ovf.i1.un |      Y      |
 | Conv_Ovf_I2_Un | conv.ovf.i2.un |      Y      |
 | Conv_Ovf_I4_Un | conv.ovf.i4.un |      Y      |
@@ -137,8 +137,8 @@
 | Conv_Ovf_U8_Un | conv.ovf.u8.un |      Y      |
 | Conv_Ovf_I_Un  | conv.ovf.i.un  |      Y      |
 | Conv_Ovf_U_Un  | conv.ovf.u.un  |      Y      |
-| Box            | box            |             |
-| Newarr         | newarr         |             |
+| Box            | box            |      Y      |
+| Newarr         | newarr         |      Y      |
 | Ldlen          | ldlen          |             |
 | Ldelema        | ldelema        |             |
 | Ldelem_I1      | ldelem.i1      |             |
@@ -162,7 +162,7 @@
 | Stelem_Ref     | stelem.ref     |             |
 | Ldelem         | ldelem         |             |
 | Stelem         | stelem         |             |
-| Unbox_Any      | unbox.any      |             |
+| Unbox_Any      | unbox.any      |      Y      |
 | Conv_Ovf_I1    | conv.ovf.i1    |      Y      |
 | Conv_Ovf_U1    | conv.ovf.u1    |      Y      |
 | Conv_Ovf_I2    | conv.ovf.i2    |      Y      |
@@ -210,10 +210,10 @@
 | Unaligned      | unaligned.     |             |
 | Volatile       | volatile.      |             |
 | Tailcall       | tail.          |      Y      |
-| Initobj        | initobj        |             |
+| Initobj        | initobj        |      Y      |
 | Constrained    | constrained.   |      Y      |
-| Cpblk          | cpblk          |             |
-| Initblk        | initblk        |             |
+| Cpblk          | cpblk          |      Y      |
+| Initblk        | initblk        |      Y      |
 | Rethrow        | rethrow        |      Y      |
 | Sizeof         | sizeof         |             |
 | Refanytype     | refanytype     |             |
