@@ -140,7 +140,7 @@
 | Box            | box            |      Y      |
 | Newarr         | newarr         |      Y      |
 | Ldlen          | ldlen          |      Y      |
-| Ldelema        | ldelema        |             |
+| Ldelema        | ldelema        |      Y      |
 | Ldelem_I1      | ldelem.i1      |      Y      |
 | Ldelem_U1      | ldelem.u1      |      Y      |
 | Ldelem_I2      | ldelem.i2      |      Y      |
