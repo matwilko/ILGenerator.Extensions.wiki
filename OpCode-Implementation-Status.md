@@ -217,4 +217,4 @@
 | Rethrow        | rethrow        |      Y      |
 | Sizeof         | sizeof         |      Y      |
 | Refanytype     | refanytype     |      Y      |
-| Readonly       | readonly.      |             |
+| Readonly       | readonly.      | Y - implicitly in LoadElementAddress*Readonly |
