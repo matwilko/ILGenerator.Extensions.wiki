@@ -120,12 +120,12 @@
 | Conv_R_Un      | conv.r.un      |      Y      |
 | Unbox          | unbox          |      Y      |
 | Throw          | throw          |      Y      |
-| Ldfld          | ldfld          |             |
-| Ldflda         | ldflda         |             |
-| Stfld          | stfld          |             |
-| Ldsfld         | ldsfld         |             |
-| Ldsflda        | ldsflda        |             |
-| Stsfld         | stsfld         |             |
+| Ldfld          | ldfld          |      Y      |
+| Ldflda         | ldflda         |      Y      |
+| Stfld          | stfld          |      Y      |
+| Ldsfld         | ldsfld         |      Y      |
+| Ldsflda        | ldsflda        |      Y      |
+| Stsfld         | stsfld         |      Y      |
 | Stobj          | stobj          |      Y      |
 | Conv_Ovf_I1_Un | conv.ovf.i1.un |      Y      |
 | Conv_Ovf_I2_Un | conv.ovf.i2.un |      Y      |
