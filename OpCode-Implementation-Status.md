@@ -76,7 +76,7 @@
 | Ldind_I4       | ldind.i4       |      Y      |
 | Ldind_U4       | ldind.u4       |      Y      |
 | Ldind_I8       | ldind.i8       |      Y      |
-| Ldind_I        | ldind.i        |             |
+| Ldind_I        | ldind.i        |      -      |
 | Ldind_R4       | ldind.r4       |      Y      |
 | Ldind_R8       | ldind.r8       |      Y      |
 | Ldind_Ref      | ldind.ref      |      Y      |
@@ -148,11 +148,11 @@
 | Ldelem_I4      | ldelem.i4      |      Y      |
 | Ldelem_U4      | ldelem.u4      |      Y      |
 | Ldelem_I8      | ldelem.i8      |      Y      |
-| Ldelem_I       | ldelem.i       |             |
+| Ldelem_I       | ldelem.i       |      -      |
 | Ldelem_R4      | ldelem.r4      |      Y      |
 | Ldelem_R8      | ldelem.r8      |      Y      |
 | Ldelem_Ref     | ldelem.ref     |      Y      |
-| Stelem_I       | stelem.i       |             |
+| Stelem_I       | stelem.i       |      -      |
 | Stelem_I1      | stelem.i1      |      Y      |
 | Stelem_I2      | stelem.i2      |      Y      |
 | Stelem_I4      | stelem.i4      |      Y      |
@@ -177,9 +177,9 @@
 | Ldtoken        | ldtoken        |      Y      |
 | Conv_U2        | conv.u2        |      Y      |
 | Conv_U1        | conv.u1        |      Y      |
-| Conv_I         | conv.i         |             |
-| Conv_Ovf_I     | conv.ovf.i     |             |
-| Conv_Ovf_U     | conv.ovf.u     |             |
+| Conv_I         | conv.i         |      -      |
+| Conv_Ovf_I     | conv.ovf.i     |      -      |
+| Conv_Ovf_U     | conv.ovf.u     |      -      |
 | Add_Ovf        | add.ovf        |      Y      |
 | Add_Ovf_Un     | add.ovf.un     |      Y      |
 | Mul_Ovf        | mul.ovf        |      Y      |
@@ -189,16 +189,16 @@
 | Endfinally     | endfinally     | N - no need to support directly, ILGenerator weaves in as necessary |
 | Leave          | leave          |      Y      |
 | Leave_S        | leave.s        |      Y      |
-| Stind_I        | stind.i        |             |
-| Conv_U         | conv.u         |             |
+| Stind_I        | stind.i        |      -      |
+| Conv_U         | conv.u         |      -      |
 | Arglist        | arglist        |      Y      |
 | Ceq            | ceq            |      Y      |
 | Cgt            | cgt            |      Y      |
 | Cgt_Un         | cgt.un         |      Y      |
 | Clt            | clt            |      Y      |
 | Clt_Un         | clt.un         |      Y      |
-| Ldftn          | ldftn          |             |
-| Ldvirtftn      | ldvirtftn      |             |
+| Ldftn          | ldftn          |      Y      |
+| Ldvirtftn      | ldvirtftn      |      Y      |
 | Ldarg          | ldarg          |      Y      |
 | Ldarga         | ldarga         |      Y      |
 | Starg          | starg          |      Y      |
