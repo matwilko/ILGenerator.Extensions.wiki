@@ -207,7 +207,7 @@
 | Stloc          | stloc          |      Y      |
 | Localloc       | localloc       |             |
 | Endfilter      | endfilter      | N - no need to support directly, ILGenerator weaves in as necessary |
-| Unaligned      | unaligned.     |             |
+| Unaligned      | unaligned.     |      Y      |
 | Volatile       | volatile.      | Y - implicitly in separate method calls where applicable |
 | Tailcall       | tail.          |      Y      |
 | Initobj        | initobj        |      Y      |
