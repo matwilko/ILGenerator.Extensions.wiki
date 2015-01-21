@@ -174,7 +174,7 @@
 | Refanyval      | refanyval      |             |
 | Ckfinite       | ckfinite       |             |
 | Mkrefany       | mkrefany       |             |
-| Ldtoken        | ldtoken        |             |
+| Ldtoken        | ldtoken        |      Y      |
 | Conv_U2        | conv.u2        |      Y      |
 | Conv_U1        | conv.u1        |      Y      |
 | Conv_I         | conv.i         |             |
