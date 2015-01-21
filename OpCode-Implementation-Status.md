@@ -205,7 +205,7 @@
 | Ldloc          | ldloc          |      Y      |
 | Ldloca         | ldloca         |      Y      |
 | Stloc          | stloc          |      Y      |
-| Localloc       | localloc       |             |
+| Localloc       | localloc       |      Y      |
 | Endfilter      | endfilter      | N - no need to support directly, ILGenerator weaves in as necessary |
 | Unaligned      | unaligned.     |      Y      |
 | Volatile       | volatile.      | Y - implicitly in separate method calls where applicable |
