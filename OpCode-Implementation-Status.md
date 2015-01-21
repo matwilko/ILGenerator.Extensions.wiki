@@ -171,9 +171,9 @@
 | Conv_Ovf_U4    | conv.ovf.u4    |      Y      |
 | Conv_Ovf_I8    | conv.ovf.i8    |      Y      |
 | Conv_Ovf_U8    | conv.ovf.u8    |      Y      |
-| Refanyval      | refanyval      |             |
+| Refanyval      | refanyval      |      Y      |
 | Ckfinite       | ckfinite       |             |
-| Mkrefany       | mkrefany       |             |
+| Mkrefany       | mkrefany       |      Y      |
 | Ldtoken        | ldtoken        |      Y      |
 | Conv_U2        | conv.u2        |      Y      |
 | Conv_U1        | conv.u1        |      Y      |
@@ -216,5 +216,5 @@
 | Initblk        | initblk        |      Y      |
 | Rethrow        | rethrow        |      Y      |
 | Sizeof         | sizeof         |      Y      |
-| Refanytype     | refanytype     |             |
+| Refanytype     | refanytype     |      Y      |
 | Readonly       | readonly.      |             |
